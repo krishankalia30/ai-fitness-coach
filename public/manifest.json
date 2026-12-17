@@ -1,0 +1,18 @@
+{
+  "name": "AI Fitness Coach",
+  "short_name": "FitCoach AI",
+  "description": "Your Personal AI Fitness Partner — Track nutrition, analyze meals with AI, plan workouts, and analyze exercise form.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101114",
+  "theme_color": "#101114",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

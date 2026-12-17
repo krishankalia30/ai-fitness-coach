@@ -1,26 +1,55 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-main: #101114;
+  --bg-secondary: #17181D;
+  --bg-card: #202127;
+  --accent-lime: #B8F36B;
+  --accent-purple: #9271FF;
+  --text-primary: #FFFFFF;
+  --text-secondary: #92949F;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-background: var(--bg-main);
+  --color-foreground: var(--text-primary);
+  --color-surface: var(--bg-secondary);
+  --color-card: var(--bg-card);
+  --color-lime-accent: var(--accent-lime);
+  --color-purple-accent: var(--accent-purple);
+  --color-muted: var(--text-secondary);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  background-color: #101114;
+  color: #FFFFFF;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101114;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b2d36;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d404d;
+}
+
+/* Safe area utility for iOS/Android PWAs */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
 }
